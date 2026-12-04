@@ -11,6 +11,7 @@
 бизнес-логика работает без ошибок и предупреждений (6 passed): 
 
 pip install -r requirements.txt
+
 python -m pytest -v
 
 Тесты запускаются на изолированной базе данных в памяти (sqlite+aiosqlite:///:memory:)
@@ -38,6 +39,7 @@ python -m pytest -v
 #### Вариант 1: Локальный запуск (Python + SQLite)
 
 pip install -r requirements.txt
+
 python -m uvicorn main:app --reload --host 127.0.0.1 --port 5050
 
 *(Альтернативно: python main.py)* 
@@ -52,6 +54,7 @@ docker-compose up --build
 #### Открытие в браузере
 
 Перейдите по адресу:
+
 **http://127.0.0.1:5050** 
 
 #### Состав проекта
